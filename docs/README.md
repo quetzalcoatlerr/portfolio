@@ -9,7 +9,7 @@ which doubles as a reproducible resume keeper.
 
 1.stly, because I love Nix and owe it an immense share of my\
 enthusiasm for Platform/Infra Engineering in general, and 2.ndly\
-because it's **reproducible** and very easy to look after\ 
+because it's **reproducible** and very easy to look after\
 (once you know enough about nix to be able to make it work) 
 
 ## Who
