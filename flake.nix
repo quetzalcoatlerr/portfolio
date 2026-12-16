@@ -14,5 +14,14 @@
         "aarch64-darwin"
       ];
       imports = [  ];
+      perSystem = { pkgs, ... }: {
+        packages.site = pkgs.runCommand "site" { src = ./.; } ''
+          mkdir -p $out
+          for f in $src/content/*.md; do
+            name=$(basename "$f" .md)
+            ${pkgs.pandoc}/bin/pandoc "$f" -s --css $src/content/q.css -o "$out/$name.html"
+          done
+        '';
+      };
     };
 }
