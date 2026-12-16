@@ -1,3 +1,7 @@
+[![AI:R READ](https://img.shields.io/badge/AI-READ-grey?style=flat&logoSize=auto&labelColor=13171f)](https://0rwx.com)
+> AI doesn't have direct read access to the repository\
+but rather acts in a search engine/mentor way
+
 # Welcome
 
 ## What
@@ -20,7 +24,7 @@ nix flakes + GitHub Actions deployment process;
 - want to make their deployments more reliable with nix and seek\
 concrete and working proof of the workflow's reproducibility
 - want to convince their employer or employees to adopt nix in\
-production and seeking for a laconic example of such an adoption
+production and seeking a laconic example of such an adoption
 
 > Special thanks to [flake-parts](https://github.com/hercules-ci/flake-parts) for making such an awesome flake\
 modules system, immensely useful, 10/10, would recommend and etc.
