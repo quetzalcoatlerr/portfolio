@@ -4,6 +4,11 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     flake-parts.url = "github:hercules-ci/flake-parts";
+
+    wrangler = {
+      url = "github:emrldnix/wrangler";
+      nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs@{ flake-parts, ... }:
@@ -14,7 +19,8 @@
         "aarch64-darwin"
       ];
       imports = [  ];
-      perSystem = { pkgs, ... }: {
+      perSystem = { pkgs, inputs', ... }: {
+        
         packages.site = pkgs.runCommand "site" { src = ./.; } ''
           mkdir -p $out
           for f in $src/content/*.md; do
@@ -22,6 +28,17 @@
             ${pkgs.pandoc}/bin/pandoc "$f" -s --css $src/content/q.css -o "$out/$name.html"
           done
         '';
+
+        apps.deploy = {
+          type = "app";
+          program = "${inputs'.wrangler.packages.wrangler}/bin/wrangler";
+        };
+
+        devShells.default = pkgs.mkShell {
+          buildInputs = [
+            inputs'.wrangler.packages.wrangler
+          ];
+        }; 
       };
     };
 }

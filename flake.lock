@@ -49,10 +49,42 @@
         "type": "github"
       }
     },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1796459985,
+        "narHash": "sha256-+2kT6bjR0z5bCswO6UMaAQu2JEJRCdq3rh2vPLXcG0g=",
+        "rev": "81aaf405385a4a2b475fa9983647adf5e057f87b",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1136551.81aaf405385a/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "wrangler": "wrangler"
+      }
+    },
+    "wrangler": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1796966769,
+        "narHash": "sha256-MWjh2OBwu/87mkYgjmUxHTXd7cu8j7sVWb/6QpDVK6E=",
+        "owner": "emrldnix",
+        "repo": "wrangler",
+        "rev": "de96525ab696b5932c6e66e38078349b2ad3b03c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "emrldnix",
+        "repo": "wrangler",
+        "type": "github"
       }
     }
   },
