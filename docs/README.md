@@ -26,5 +26,10 @@ concrete and working proof of the workflow's reproducibility
 - want to convince their employer or employees to adopt nix in\
 production and seeking a laconic example of such an adoption
 
+## License
+
+The code in the repository is licensed under the [MIT](./docs/LICENSE),\
+the contents of a resulting website may be subjected to some CC license\
+
 > Special thanks to [flake-parts](https://github.com/hercules-ci/flake-parts) for making such an awesome flake\
 modules system, immensely useful, 10/10, would recommend and etc.
