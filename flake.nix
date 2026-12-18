@@ -7,8 +7,10 @@
 
     wrangler = {
       url = "github:emrldnix/wrangler";
-      nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    agenix-shell.url = "github:aciceri/agenix-shell"; 
   };
 
   outputs = inputs@{ flake-parts, ... }:
@@ -18,8 +20,18 @@
         "aarch64-linux"
         "aarch64-darwin"
       ];
-      imports = [  ];
-      perSystem = { pkgs, inputs', ... }: {
+      imports = [ inputs.agenix-shell.flakeModules.default ];
+
+      # secrets for the shell
+      agenix-shell = {
+        identityPaths = [ "$HOME/.config/age/keys.txt" ];
+        secrets = {
+          CLOUDFLARE_API_TOKEN.file = ./secrets/cloudflare_api_token.age;
+          CLOUDFLARE_ACCOUNT_ID.file = ./secrets/cloudflare_account_id.age;
+        };
+      };
+      
+      perSystem = { pkgs, lib, config, inputs', ... }: {
         
         packages.site = pkgs.runCommand "site" { src = ./.; } ''
           mkdir -p $out
@@ -38,6 +50,10 @@
           buildInputs = [
             inputs'.wrangler.packages.wrangler
           ];
+
+          shellHook = ''
+            source ${lib.getExe config.agenix-shell.installationScript}
+          '';
         }; 
       };
     };
