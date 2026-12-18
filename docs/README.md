@@ -9,6 +9,8 @@ but rather acts in a search engine/mentor way
  What you're looking at is the source repo of my portfolio website,\
 which doubles as a reproducible resume keeper.
 
+>> You can have a look at what's done and how's it done in the [overview](./OVERVIEW.md)
+
 ## Why
 
 1.stly, because I love Nix and owe it an immense share of my\
@@ -28,7 +30,7 @@ production and seeking a laconic example of such an adoption
 
 ## License
 
-The code in the repository is licensed under the [MIT](./docs/LICENSE),\
+The code in the repository is licensed under the [MIT](./LICENSE),\
 the contents of a resulting website may be subjected to some CC license\
 
 > Special thanks to [flake-parts](https://github.com/hercules-ci/flake-parts) for making such an awesome flake\
