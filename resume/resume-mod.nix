@@ -7,11 +7,11 @@
       builder = inputs'.jsonresume-nix.packages.resumed-macchiato;
       inherit (inputs'.jsonresume-nix.packages) fmt-as-json;
 
-      resume = pkgs.runCommand "resume" { src = ./.; } ''
-        ln -s $src/resume/resume.nix resume.nix
+      resume = pkgs.runCommand "resume" {} ''
+        ln -s ${./resume.nix} resume.nix
         HOME=$(mktemp -d) ${lib.getExe self'.packages.builder}
         mkdir $out
-        cp -v resume.html $out/r-general.html
+        cp -v resume.html $out/resume.html
       '';
     };
      
