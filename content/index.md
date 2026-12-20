@@ -4,4 +4,5 @@
 
 >this website is under rapid developement, the content is coming ASAP
 
-// github action test push
+This website is a nix flake itself,\
+see the [git](https://github.com/quetzalcoatlerr/portfolio) repo for deployment details
