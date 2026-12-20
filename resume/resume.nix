@@ -3,7 +3,7 @@
 
   basics = {
     name = "Fiodar Manko";
-    label = "Nix&NixOS Platform Engineer";
+    label = "Nix & NixOS Platform Engineer";
     image = "";
     email = "hi@quetzalcoatlerr.net";
     phone = "+421 944 216 258";
@@ -33,6 +33,11 @@
         network = "GitHub";
         username = "quetzalcoatlerr";
         url = "https://github.com/quetzalcoatlerr";
+      }
+      {
+        network = "Sifa ID";
+        username = "quetzalcoatlerr.net";
+        url = "https://sifa.id/p/quetzalcoatlerr.net";
       }
     ];
   };
@@ -106,7 +111,7 @@
   languages = [
     {
       language = "English";
-      fluency = "C1+";
+      fluency = "Fluent";
     }
     {
       language = "Russian";
@@ -114,11 +119,11 @@
     }
     {
       language = "Slovak";
-      fluency = "B2+";
+      fluency = "Fluent";
     }
     {
       language = "Polish";
-      fluency = "A2 Spoken, higher Reading";
+      fluency = "Intermediate";
     }
   ];
 
@@ -144,12 +149,12 @@
     }
   ];
 
-  references = [
-    {
-      name = "";
-      reference = "";
-    }
-  ];
+  # references = [
+  #   {
+  #     name = "";
+  #     reference = "";
+  #   }
+  # ];
 
   projects = [
     {
@@ -167,7 +172,7 @@
         "Portfolio"
       ];
       startDate = "2026-12-01";
-      endDate = "-";
+      endDate = "2026-12-12";
       url = "https://quetzalcoatlerr.net";
       roles = [
         "Designer"
@@ -183,6 +188,6 @@
     version = "v1.0.0";
     lastModified = "2026-12-05";
     # see themes here: https://jsonresume.org/themes/
-    theme = "pro";
+    theme = "papirus";
   };
 }
