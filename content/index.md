@@ -17,9 +17,9 @@ the [flake](https://github.com/quetzalcoatlerr/portfolio/blob/main/flake.nix) an
 
 # Navigation
 
-[Projects](./projects.html)
-[Resume](./resume.html)
-[About](./about.html)
+[Projects](./projects.html)\
+[Resume](./resume.html)\
+[About](./about.html)\
 [Contact me](mailto:hi@quetzalcoatlerr.net)
 
 <script src="https://sifa.id/embed.js" data-handle="quetzalcoatlerr.net" data-theme="light" data-accent="#000000"></script>
