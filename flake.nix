@@ -35,9 +35,18 @@
         
         packages.site = pkgs.runCommand "site" { src = ./.; } ''
           mkdir -p $out
+          
+          toc_f=""
+          embed_f="-s --embed-resources --css $src/content/q.css"
+          
           for f in $src/content/*.md; do
             name=$(basename "$f" .md)
-            ${pkgs.pandoc}/bin/pandoc "$f" -s --css $src/content/q.css -o "$out/$name.html"
+            
+            if [ "$name" = "index" ]; then
+              toc_f="--toc --toc-depth=2"
+            fi
+
+            ${pkgs.pandoc}/bin/pandoc "$f" $embed_f $toc_f -o "$out/$name.html"
           done
         '';
 
