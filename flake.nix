@@ -10,7 +10,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    agenix-shell.url = "github:aciceri/agenix-shell"; 
+    agenix-shell.url = "github:aciceri/agenix-shell";
+
+    jsonresume-nix.url = "github:etu/jsonresume-nix";
   };
 
   outputs = inputs@{ flake-parts, ... }:
@@ -20,7 +22,10 @@
         "aarch64-linux"
         "aarch64-darwin"
       ];
-      imports = [ inputs.agenix-shell.flakeModules.default ];
+      imports = [
+        inputs.agenix-shell.flakeModules.default
+        ./resume/resume-mod.nix
+      ];
 
       # secrets for the shell
       agenix-shell = {
