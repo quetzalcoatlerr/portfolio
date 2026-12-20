@@ -12,7 +12,7 @@ with my Cloudflare account
 **If you're willing to read through a more detailed\
 overview, here you go!**
 
-- A nix flake responsive on multiple syste architectures,\
+- A nix flake responsive on multiple system architectures,\
 based on the flake-parts `perSystem` attribute
   - inside of it: the main `site` package\
   which is responsible for the reproducible builds\
@@ -22,7 +22,7 @@ based on the flake-parts `perSystem` attribute
   for eployment
   - a devShell containing the same wrangler version,\
   for local testing of the deployment
-  - secrets module (todo), which makes my Cloudflare\
+  - secrets module, which makes my Cloudflare\
   account ID and an API token accessible inside the devShell\
   while not committing them plainly into the repository
   - the `site`'s metadata (todo), such as a license
