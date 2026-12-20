@@ -36,9 +36,9 @@
         };
       };
       
-      perSystem = { pkgs, lib, config, inputs', ... }: {
+      perSystem = { pkgs, lib, config, inputs', self', ... }: {
         
-        packages.site = pkgs.runCommand "site" { src = ./.; } ''
+        packages.site-base = pkgs.runCommand "site" { src = ./.; } ''
           mkdir -p $out
           
           toc_f=""
@@ -54,6 +54,14 @@
             ${pkgs.pandoc}/bin/pandoc "$f" $embed_f $toc_f -o "$out/$name.html"
           done
         '';
+
+        packages.site = pkgs.symlinkJoin {
+          name = "site";
+          paths = [
+            self'.packages.site-base
+            self'.packages.resume
+          ];
+        };
 
         apps.deploy = {
           type = "app";
