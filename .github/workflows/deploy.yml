@@ -13,9 +13,15 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: DeterminateSystems/determinate-nix-action@main
-      - uses: cachix/cachix-action@v17
+      - name: trust runner user
+        run: |
+          echo "trusted-users = root runner" | sudo tee -a /etc/nixos/nix.conf
+          sudo pkill nix-daemon
+      - uses: cachix/cachix-action@v18
         with: 
           name: querzalcoatlerr-portfolio
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
+      - name: diad
+        run: cachix doctor
       - run: nix build .#site
       - run: nix run .#deploy -- pages deploy --branch=main --commit-dirty=true
