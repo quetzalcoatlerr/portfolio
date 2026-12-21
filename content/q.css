@@ -13,6 +13,17 @@ h1, h2 { letter-spacing: -0.02em; }
 
 a { color: #46A5FF; }
 
+a:link    { color: #AAAAAA; }
+a:visited { color: #666666; }
+a:hover   { color: #FF5733; } 
+a:active  { color: #FF0000; }
+
+header#title-block-header h1.title::before {
+  content: "λ ";
+  color: #fbe9fd;
+  font-weight: 700;
+}
+
 /* desktop: TOC fixed left */
 @media (min-width: 1100px) {
   #TOC {
