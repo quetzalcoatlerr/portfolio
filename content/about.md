@@ -30,4 +30,8 @@ Before you ask - yes, I am interested in other things as well. Here's a couple:
 
 ## Programming Languages & Compilers
 
+Type systems and IRs are my primary concerns, and I even started tinkering on my own DSL, but that's a story to be told when I start formalizing my experiments in a more version-controlled environment than [anytype](https://anytype.io/). 
+
 ## Urban Planning & Public Transport
+
+Architecture and how people interact with it, I especially gravitate towards brutalism. Also, no city is interesting enough on its own, the fascinating part is how it pumps around thousands of people on a daily basis, the public transport systems are both enticing anduseful to look into. For a systems engineer, studying a system of such scale is nothing but pure professional gain.   
