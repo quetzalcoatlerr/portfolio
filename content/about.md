@@ -8,9 +8,7 @@ header-includes: |
 
 I'm Fiodar (quetzal), a Platform & Systems Engineer from Bratislava.
 
-I went from **Applied Mechatronics** at TUKE to **Applied Mathematics** at STUBA,\
-and alongside that - fell down a rabbit hole called Nix, getting into functional programming\
-and systems engineering on my way.
+I went from **Applied Mechatronics** at TUKE to **Applied Mathematics** at STUBA, and alongside that - fell down a rabbit hole called Nix, getting into functional programming and systems engineering on my way.
 
 What's the anchor point for all three, you may ask?\
 It's the main workflow:\
@@ -18,13 +16,13 @@ understanding how something's built\
 -> proving it works\
 -> making the working system reliable
 
-Why make something that's so fragile and prone to breaking just from\
-one random dependancy update when there's **Nix** to prevent it?\
+Why make something that's so fragile and prone to breaking just from one random dependancy update when there's **Nix** to prevent it?\
 Don't ask me, I have virtually everything "nixed" these days!
 
-Nix allows for the most predictable and maintainable systems in existence
+Nix allows for the most predictable and boring to maintain (in a good way, don't warry) systems.
+
 > once you know **enough** to do the thing you need with it...\
-(and believe me, nix can do it all if you know enough!)
+> (and believe me, nix can do it all if you know enough!)
 
 # Interests
 
